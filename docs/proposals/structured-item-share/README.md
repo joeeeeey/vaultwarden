@@ -5,6 +5,9 @@ structured Send link from an existing Login item.
 
 They are design artifacts, not screenshots of implemented functionality.
 
+Proposal discussion:
+https://github.com/dani-garcia/vaultwarden/discussions/7427
+
 ## Sender flow
 
 - `02-proposed-item-detail.webp`: proposed `Share link` entry point.
